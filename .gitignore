@@ -16,4 +16,4 @@ SiteBackup-18-10/
 *.tif
 
 # Vídeo muito pesado (>100MB) dentro da pasta beta
-Site/beta/video/paciente_03_linear.mp4
+beta/video/paciente_03_linear.mp4
