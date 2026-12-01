@@ -1,0 +1,127 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Carlito Contini</title>
+<link media="screen" type="text/css" rel="stylesheet" href="css/all.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/bg.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/menu.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/timeline.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/gallery.css" />
+		
+<link rel="stylesheet" href="css/supersized.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/supersized.shutter.css" type="text/css" media="screen" />
+		
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.1/jquery.min.js"></script>
+<script type="text/javascript" src="js/jquery.easing.min.js"></script>
+
+<script type="text/javascript" src="js/supersized.3.2.7.min.js"></script>
+<script type="text/javascript" src="js/supersized.shutter.min.js"></script>
+		
+		<script type="text/javascript">
+			
+			jQuery(function($){
+				
+				$.supersized({
+				
+					// Functionality
+					slide_interval          :   6000,		// Length between transitions
+					transition              :   1, 			// 0-None, 1-Fade, 2-Slide Top, 3-Slide Right, 4-Slide Bottom, 5-Slide Left, 6-Carousel Right, 7-Carousel Left
+					transition_speed		:	700,		// Speed of transition
+															   
+					// Components							
+					slide_links				:	'blank',	// Individual links for each slide (Options: false, 'num', 'name', 'blank')
+					slides 					:  	[			// Slideshow Images
+														{image : 'http://www.carlitocontini.com/beta/img/frames/o-paciente-circular-01.jpg',
+														title : 'Frames do video O Paciente Circular, 2009',
+														thumb : 'http://www.carlitocontini.com/beta/img/frames/thumb/o-paciente-circular-01.jpg',
+														url : ''},
+
+														{image : 'http://www.carlitocontini.com/beta/img/frames/o-paciente-circular-02.jpg',
+														title : 'Frames do video O Paciente Circular, 2009',
+														thumb : 'http://www.carlitocontini.com/beta/img/frames/thumb/o-paciente-circular-02.jpg',
+														url : ''},
+
+														{image : 'http://www.carlitocontini.com/beta/img/frames/o-paciente-circular-03.jpg',
+														title : 'Frames do video O Paciente Circular, 2009',
+														thumb : 'http://www.carlitocontini.com/beta/img/frames/thumb/o-paciente-circular-03.jpg',
+														url : ''},
+
+														{image : 'http://www.carlitocontini.com/beta/img/frames/o-paciente-circular-04.jpg',
+														title : 'Frames do video O Paciente Circular, 2009',
+														thumb : 'http://www.carlitocontini.com/beta/img/frames/thumb/o-paciente-circular-04.jpg',
+														url : ''},
+
+														{image : 'http://www.carlitocontini.com/beta/img/frames/o-paciente-circular-01.jpg',
+														title : 'Frames do video O Paciente Circular, 2009',
+														thumb : 'http://www.carlitocontini.com/beta/img/frames/thumb/o-paciente-circular-01.jpg',
+														url : ''},
+
+														{image : 'http://www.carlitocontini.com/beta/img/frames/o-paciente-circular-02.jpg',
+														title : 'Frames do video O Paciente Circular, 2009',
+														thumb : 'http://www.carlitocontini.com/beta/img/frames/thumb/o-paciente-circular-02.jpg',
+														url : ''},
+
+														{image : 'http://www.carlitocontini.com/beta/img/frames/o-paciente-circular-03.jpg',
+														title : 'Frames do video O Paciente Circular, 2009',
+														thumb : 'http://www.carlitocontini.com/beta/img/frames/thumb/o-paciente-circular-03.jpg',
+														url : ''},
+
+														{image : 'http://www.carlitocontini.com/beta/img/frames/o-paciente-circular-04.jpg',
+														title : 'Frames do video O Paciente Circular, 2009',
+														thumb : 'http://www.carlitocontini.com/beta/img/frames/thumb/o-paciente-circular-04.jpg',
+														url : ''}
+												]
+					
+				});
+		    });
+		    
+		</script>
+		
+	</head>
+	
+	
+
+<body>
+	<!-- MENU / FOOTER -->
+	<div id="menu">
+		<ul>
+			<li><a href="index.html">Início</a></li>
+			<li class="atual"><a href="#">Imagens</a>
+				<div id="submenu" class="big">
+					<ul id="galeria">
+						<li><a href="pinturas.html">PINTURAS</a></li>
+						<li><a href="videos.html">VIDEOS</a></li>
+						<li><a href="fotografia.html">FOTOGRAFIA</a>
+							<!-- <div id="sub-submenu">
+								<span><a href="fotografia.html#ampliacoes">AMPLIAÇÕES</a></span>
+								<span><a href="fotografia.html#framesselecionados">FRAMES SELECIONADOS</a></span>
+							</div> -->
+						</li>
+						<li><a href="exposicoes.html">EXPOSIÇÕES</a></li>
+						<li><a href="estudio.html">ESTÚDIO</a></li>
+						
+					</ul>
+				</div></li>
+			<li><a href="textos-e-publicacoes.html">Textos e publicações</a></li>
+			<li><a href="biografia.html">Biografia</a></li>
+			<li><a href="contato.html">Contato</a></li>
+		</ul>
+		<a onclick="toggleFullScreen()"><div id="fullscreen">fullscreen</div></a>
+	</div>
+
+	<!-- CONTEÚDO -->
+	<div id="logo" class="inner" style="margin-top:70px;">Carlito Contini</div>
+	<div id="legenda">
+		frames do video <strong>O Paciente Circular</strong>, 2009<br>
+		ampliações fotográficas em jato de tinta s/ papel de algodão - 45 x 65 cm
+	</div>
+	
+	
+	<div id="thumb-tray" class="load-item">
+		<div id="thumb-back"></div>
+		<div id="thumb-forward"></div>
+	</div>
+	<!-- <div id="slidecaption"></div> -->
+</body>
+</html>

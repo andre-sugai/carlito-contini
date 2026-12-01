@@ -1,0 +1,47 @@
+div#menu{position: fixed; left: 0; right: 0; bottom: 0; z-index: 1; height: 40px; color: #666;}
+div#menu ul{list-style: none; padding: 0;}
+div#menu ul li{cursor: pointer; float: left; font-size: 13px; padding: 10px 20px; text-transform: uppercase;}
+div#menu ul li a{padding: 5px; color: #666; text-decoration: none;}
+div#menu ul li a:hover, .atual a{color: #000 !important;}
+div#menu ul li a{padding: 5px; color: #666; text-decoration: none;}
+div#menu ul li a.index{color: #fff !important;}
+
+div#menu ul li ul {display: none; left: 300px; position: absolute;}
+#galeria {left: 140px !important ;}
+div#menu ul li:hover ul{display: block;}
+
+
+div#menu div#fullscreen{ font-size: 12px; width: 100px; float: right; letter-spacing: 0.2em; padding: 10px;cursor: pointer;}
+div#menu div#fullscreen:hover{opacity: 0.5;}
+
+div#submenu{position: fixed; left: 0; right: 0; bottom: 40px; z-index: 1; height: 95px; color: #FFF; padding: 10px;
+background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMCUiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwMDAwMCIgc3RvcC1vcGFjaXR5PSIwLjIiLz4KICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2ZmZmZmZiIgc3RvcC1vcGFjaXR5PSIwLjIiLz4KICA8L2xpbmVhckdyYWRpZW50PgogIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxIiBoZWlnaHQ9IjEiIGZpbGw9InVybCgjZ3JhZC11Y2dnLWdlbmVyYXRlZCkiIC8+Cjwvc3ZnPg==);
+background: -moz-linear-gradient(left,  rgba(157,157,157,0.5) 0%, rgba(255,255,255,0.1) 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right top, color-stop(0%,rgba(0,0,0,0.1)), color-stop(100%,rgba(255,255,255,0.1))); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(left,  rgba(157,157,157,0.5) 0%,rgba(255,255,255,0.1) 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(left,  rgba(157,157,157,0.5) 0%,rgba(255,255,255,0.1) 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(left,  rgba(157,157,157,0.5) 0%,rgba(255,255,255,0.1) 100%); /* IE10+ */
+background: linear-gradient(to right,  rgba(157,157,157,0.5) 0%,rgba(255,255,255,0.1) 100%); /* W3C */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#33000000', endColorstr='#33ffffff',GradientType=1 ); /* IE6-8 */
+}}
+div.big{height: 100px !important;}
+div.small{height: 40px !important;}
+div#submenu:hover{display: block;}
+div#submenu ul li{float: none; border-left: solid 1px #000; padding:0 0 0 5px;  }
+div#submenu ul li a{color: #000; padding: 0 14px; margin: 0;}
+div#submenu ul li a:hover{color: #666;}
+
+div#menu ul li #submenu{display: none;}
+div#menu ul li:hover #submenu{display: block;}
+
+div#submenu  #infocontato { color: black; left: 567px; position: absolute; }
+div#submenu  #infocontato li { padding: 0 10px;}
+div#submenu  #infocontato li a{ padding: 0;}
+
+div#submenu  #spancontato { color: black; font-size: 10px; left: 380px; position: absolute;}
+
+div#submenu ul li:hover #sub-submenu{display: block;}
+
+div#sub-submenu{float: right; position: relative; display: none;margin-top: -19px;}
+div#sub-submenu span{ float: left; position: relative; background-color: #FFF; font-style: italic;;}
+div#sub-submenu span a{ color: gray !important;}

@@ -1,0 +1,227 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>carlitocontini.com</title>
+<link media="screen" type="text/css" rel="stylesheet" href="css/all-frames.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/bg-frames.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/menu-frames.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/timeline-frames.css" />
+
+<script type="text/javascript" src="http://code.jquery.com/jquery-latest.js"></script>
+<script src="js/fullscreen.js"></script>
+<script type="text/javascript" src="js/jquery.tinyscrollbar.min.js"></script>
+
+<!-- Second, add the Timer and Easing plugins -->
+<script type="text/javascript" src="js/jquery.timers-1.2.js"></script>
+<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
+
+<!-- Third, add the GalleryView Javascript and CSS files -->
+<script type="text/javascript" src="js/jquery.galleryview-3.0-dev.js"></script>
+<link type="text/css" rel="stylesheet" href="css/jquery.galleryview-3.0-dev.css" />
+
+<script type="text/javascript">
+	$(document).ready(function(){
+		$('#right').tinyscrollbar();	
+	});
+</script>
+
+<script type="text/javascript">
+	$(function(){
+		$('#myGallery').galleryView({
+		transition_speed: 1000, 		//INT - duration of panel/frame transition (in milliseconds)
+		transition_interval: 4000, 		//INT - delay between panel/frame transitions (in milliseconds)
+		easing: 'swing', 				//STRING - easing method to use for animations (jQuery provides 'swing' or 'linear', more available with jQuery UI or Easing plugin)
+		show_panels: true, 				//BOOLEAN - flag to show or hide panel portion of gallery
+		show_panel_nav: false, 			//BOOLEAN - flag to show or hide panel navigation buttons
+		enable_overlays: true, 			//BOOLEAN - flag to show or hide panel overlays
+		
+		panel_width: 470, 				//INT - width of gallery panel (in pixels)
+		panel_height: 310, 				//INT - height of gallery panel (in pixels)
+		panel_animation: 'fade', 		//STRING - animation method for panel transitions (crossfade,fade,slide,none)
+		panel_scale: 'fit', 			//STRING - cropping option for panel images (crop = scale image and fit to aspect ratio determined by panel_width and panel_height, fit = scale image and preserve original aspect ratio)
+		overlay_position: 'bottom', 	//STRING - position of panel overlay (bottom, top)
+		pan_images: true,				//BOOLEAN - flag to allow user to grab/drag oversized images within gallery
+		pan_style: 'track',				//STRING - panning method (drag = user clicks and drags image to pan, track = image automatically pans based on mouse position
+		pan_smoothness: 15,				//INT - determines smoothness of tracking pan animation (higher number = smoother)
+		start_frame: 1, 				//INT - index of panel/frame to show first when gallery loads
+		show_filmstrip: true, 			//BOOLEAN - flag to show or hide filmstrip portion of gallery
+		show_filmstrip_nav: true, 		//BOOLEAN - flag indicating whether to display navigation buttons
+		enable_slideshow: true,			//BOOLEAN - flag indicating whether to display slideshow play/pause button
+		autoplay: true,				//BOOLEAN - flag to start slideshow on gallery load
+		show_captions: false, 			//BOOLEAN - flag to show or hide frame captions	
+		filmstrip_size: 5, 				//INT - number of frames to show in filmstrip-only gallery
+		filmstrip_style: 'scroll', 		//STRING - type of filmstrip to use (scroll = display one line of frames, scroll filmstrip if necessary, showall = display multiple rows of frames if necessary)
+		filmstrip_position: 'top', 	//STRING - position of filmstrip within gallery (bottom, top, left, right)
+		frame_width: 107, 				//INT - width of filmstrip frames (in pixels)
+		frame_height: 130, 				//INT - width of filmstrip frames (in pixels)
+		frame_opacity: 0.5, 			//FLOAT - transparency of non-active frames (1.0 = opaque, 0.0 = transparent)
+		frame_scale: 'crop', 			//STRING - cropping option for filmstrip images (same as above)
+		frame_gap: 7, 					//INT - spacing between frames within filmstrip (in pixels)
+		show_infobar: false,				//BOOLEAN - flag to show or hide infobar
+		infobar_opacity: .3				//FLOAT - transparency for info bar
+		});
+	});
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0", user-scalable="no">
+    
+</head>
+    
+<input type="checkbox" id="bt_menu">
+   <!-- <label for="bt_menu">&#9776;</label> -->
+<div id="menu_border">
+    <label for="bt_menu">
+    <span></span>
+    <span></span>
+    <span></span>
+         </label> 
+</div>
+    <nav class="menumobile">
+    <ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="#">IMAGES</a>
+        <ul>
+        <li><a href="mobile-paintings.html">PAINTINGS</a></li>
+        <li><a href="videos.html">VIDEOS</a></li>
+            <li class="menor"><a href="expansions.html">EXPANSIONS</a></li>
+            <li class="menor"><a href="frames-mobile.html">SELECTED FRAMES</a></li>
+        <li><a href="studio-mobile.html">STUDIO</a></li>
+        </ul>
+    </li>
+    <li><a href="texts-and-publications-mobile.html">TEXTS AND PUBLICATIONS</a></li>
+    <li><a href="biography-mobile.html">BIOGRAPHY</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+    </nav>
+    
+<!--[if gte IE 9]>
+  <style type="text/css">
+    .gradient {
+       filter: none;
+    }
+  </style>
+<![endif]-->
+<body>
+	<!-- BACKGROUND -->
+	<!-- <div id="bgnone"></div> -->
+	<div id="gradient"></div>
+
+	<!-- MENU / FOOTER -->
+	<div id="menu">
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li ><a href="frames.html#">Pictures</a>
+				<div id="submenu" class="big">
+					<ul id="galeria">
+						<li><a href="paiting.html">PAINTINGS</a></li>
+						<li><a href="videos.html">VIDEOS</a>
+							<div id="sub-submenu">
+								<span><a href="videos.html">CIRCULAR PATIENT, 2009, 3 RECORDINGS OF VIDEO INSTALLATION</a></span>
+							</div>
+						</li>
+						<li class="atual" ><a href="frames.html#">PHOTOGRAPHS</a>
+							<div id="sub-submenu">
+								<span><a href="expansions.html">EXPANSIONS</a></span>
+								<span><a href="frames.html">SELECTED FRAMES</a></span>
+							</div>
+						</li>
+						<li><a href="studio.html">STUDIO</a></li>
+					</ul>
+				</div></li>
+			<li><a href="texts-and-publications.html">Texts and publications</a></li>
+			<li><a href="biography.html">Biography</a></li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul>
+		<a onclick="toggleFullScreen()"><div id="fullscreen">fullscreen</div></a>
+	</div>
+	<!-- END MENU / FOOTER -->
+
+	<!-- CONTEÚDO -->
+	<div id="logo" class="inner">Carlito Contini</div>
+
+	<h1>Selectes frames</h1>
+	<div class="frames">
+
+		<ul id="myGallery">
+			<li><img data-frame="img/frames/thumb/01.jpg" src="img/frames/01.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/02.jpg" src="img/frames/02.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<!-- <li><img data-frame="img/frames/thumb/03.jpg" src="img/frames/03.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/04.jpg" src="img/frames/04.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" /> -->
+			<li><img data-frame="img/frames/thumb/05.jpg" src="img/frames/05.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/06.jpg" src="img/frames/06.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/07.jpg" src="img/frames/07.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/08.jpg" src="img/frames/08.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/09.jpg" src="img/frames/09.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/10.jpg" src="img/frames/10.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/11.jpg" src="img/frames/11.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/12.jpg" src="img/frames/12.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/13.jpg" src="img/frames/13.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/14.jpg" src="img/frames/14.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/15.jpg" src="img/frames/15.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/16.jpg" src="img/frames/16.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/17.jpg" src="img/frames/17.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/18.jpg" src="img/frames/18.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/19.jpg" src="img/frames/19.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/20.jpg" src="img/frames/20.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/21.jpg" src="img/frames/21.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/22.jpg" src="img/frames/22.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/23.jpg" src="img/frames/23.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/24.jpg" src="img/frames/24.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/25.jpg" src="img/frames/25.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/26.jpg" src="img/frames/26.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/27.jpg" src="img/frames/27.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/28.jpg" src="img/frames/28.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/29.jpg" src="img/frames/29.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/30.jpg" src="img/frames/30.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/31.jpg" src="img/frames/31.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/32.jpg" src="img/frames/32.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/33.jpg" src="img/frames/33.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/34.jpg" src="img/frames/34.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/35.jpg" src="img/frames/35.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/36.jpg" src="img/frames/36.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/37.jpg" src="img/frames/37.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/38.jpg" src="img/frames/38.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/39.jpg" src="img/frames/39.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/40.jpg" src="img/frames/40.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/41.jpg" src="img/frames/41.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/42.jpg" src="img/frames/42.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/43.jpg" src="img/frames/43.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/44.jpg" src="img/frames/44.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/45.jpg" src="img/frames/45.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/46.jpg" src="img/frames/46.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/47.jpg" src="img/frames/47.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/48.jpg" src="img/frames/48.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/49.jpg" src="img/frames/49.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/50.jpg" src="img/frames/50.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/51.jpg" src="img/frames/51.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/52.jpg" src="img/frames/52.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/53.jpg" src="img/frames/53.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/54.jpg" src="img/frames/54.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/55.jpg" src="img/frames/55.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/56.jpg" src="img/frames/56.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/57.jpg" src="img/frames/57.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			<li><img data-frame="img/frames/thumb/58.jpg" src="img/frames/58.jpg" title="frame do video O Paciente Circular" data-description="ampliações fotográficas em jato de tinta s/ papel de algodão" />
+			
+		</ul>
+
+		<br />
+
+		<h3  class="legenda-frames">SELECTED FRAMES FROM THE CIRCULAR PATIENT VIDEO, 2009</h3>
+
+	</div>	
+
+<script type="text/javascript">
+$('#sub-submenu span a').mouseenter(function() {
+	$(this).parent().parent().prev().css('background-color', 'black');
+	$(this).parent().parent().prev().css('color', '#C0C0C0');
+});
+
+$('#sub-submenu span a').mouseleave(function() {
+	$(this).parent().parent().prev().css('background-color', '');
+	$(this).parent().parent().prev().css('color', '');
+});
+</script>
+
+</body>
+</html>

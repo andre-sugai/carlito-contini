@@ -1,0 +1,36 @@
+div#menu{position: fixed; left: 0; right: 0; bottom: 0; z-index: 1;background: #000; height: 40px; color: #fff;}
+div#menu ul{list-style: none; padding: 0;}
+div#menu ul li{cursor: pointer; float: left; font-size: 13px; padding: 10px 20px; text-transform: uppercase;}
+div#menu ul li a{padding: 5px; color: #fff; text-decoration: none;}
+div#menu ul li a:hover, #pagAtual{color: #c0c0c0 !important;}
+
+div#menu ul li ul {display: none; left: 300px; position: absolute;}
+#galeria {left: 140px !important ;}
+div#menu ul li:hover ul{display: block;}
+
+
+div#menu div#fullscreen{background: url(../img/fullscreen.png) no-repeat right; font-size: 12px; width: 100px; float: right; letter-spacing: 0.2em; padding: 10px; margin: 0 50px; cursor: pointer;}
+div#menu div#fullscreen:hover{opacity: 0.5;}
+
+div#submenu{position: fixed; left: 0; right: 0; bottom: 40px; z-index: 1; background: #999; height: 64px; color: #FFF; padding: 10px;}
+div.big{height: 80px !important;}
+div.small{height: 40px !important;}
+div#submenu:hover{display: block;}
+div#submenu ul li{float: none; border-left: solid 1px #000; padding:0 0 0 5px;  }
+div#submenu ul li a{color: #000; padding: 0 14px; margin: 0;}
+div#submenu ul li a:hover{color: #FFF; background-color: #000;}
+
+div#menu ul li #submenu{display: none;}
+div#menu ul li:hover #submenu{display: block;}
+
+div#submenu  #infocontato { color: black; left: 567px; position: absolute; }
+div#submenu  #infocontato li { padding: 0 10px;}
+div#submenu  #infocontato li a{ padding: 0;}
+
+div#submenu  #spancontato { color: black; font-size: 10px; left: 380px; position: absolute;}
+
+div#submenu ul li:hover #sub-submenu{display: block;}
+
+div#sub-submenu{float: right; position: relative; display: none;}
+div#sub-submenu span{ float: left; position: relative; background-color: black; font-style: italic;;}
+div#sub-submenu span a{ color: gray !important;}

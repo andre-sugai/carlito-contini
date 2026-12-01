@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Carlito Contini</title>
+<link media="screen" type="text/css" rel="stylesheet" href="css/all.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/bg.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/menu.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/timeline.css" />
+
+<script type="text/javascript" src="http://code.jquery.com/jquery-latest.js"></script>
+<script src="js/fullscreen.js"></script>
+<script type="text/javascript" src="js/jquery.tinyscrollbar.min.js"></script>
+
+<script type="text/javascript">
+	$(document).ready(function(){
+		$('#right').tinyscrollbar();	
+	});
+</script>
+
+	
+</head>
+<!--[if gte IE 9]>
+  <style type="text/css">
+    .gradient {
+       filter: none;
+    }
+  </style>
+<![endif]-->
+<body>
+	<!-- BACKGROUND -->
+	<!-- <div id="bgnone"></div> -->
+	<div id="gradient"></div>
+
+	<!-- MENU / FOOTER -->
+	<div id="menu">
+		<ul>
+			<li><a href="index.html">Início</a></li>
+			<li><a href="#">Imagens</a>
+				<div id="submenu" class="big">
+					<ul id="galeria">
+						<li><a href="pinturas.html">PINTURAS</a></li>
+						<li><a href="videos.html">VIDEOS</a></li>
+						<li><a href="fotografia.html">FOTOGRAFIA</a></li>
+						<li><a href="exposicoes.html">EXPOSIÇÕES</a></li>
+						<li><a href="estudio.html">ESTÚDIO</a></li>
+						
+					</ul>
+				</div></li>
+			<li><a href="textos-e-publicacoes.html">Textos e publicações</a></li>
+			<li><a href="biografia.html">Biografia</a></li>
+			<li class="atual"><a href="contato.html">Contato</a></li>
+		</ul>
+		<a onclick="toggleFullScreen()"><div id="fullscreen">fullscreen</div></a>
+	</div>
+	<!-- END MENU / FOOTER -->
+
+	<!-- CONTEÚDO -->
+	<div id="logo" class="inner">Carlito Contini</div>
+	<h1>Contato</h1>
+	<div id="right">
+
+		<h2>INFORMAÇÕES DE CONTATO:</h2>
+		<p>+55 11 973 786 067<br>
+		<a href="mailto:carlito.contini@gmail.com">CARLITO.CONTINI@GMAIL.COM</a></p>
+
+	</div>
+
+<script type="text/javascript">
+$('#sub-submenu span a').mouseenter(function() {
+	$(this).parent().parent().prev().css('background-color', 'white');
+	$(this).parent().parent().prev().css('color', '#333');
+});
+
+$('#sub-submenu span a').mouseleave(function() {
+	$(this).parent().parent().prev().css('background-color', '');
+	$(this).parent().parent().prev().css('color', '');
+});
+</script>
+
+</body>
+</html>

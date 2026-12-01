@@ -1,0 +1,105 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Carlito Contini</title>
+<link media="screen" type="text/css" rel="stylesheet" href="css/all.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/bg.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/menu.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/timeline.css" />
+
+<script type="text/javascript" src="http://code.jquery.com/jquery-latest.js"></script>
+<script src="js/fullscreen.js"></script>
+<script type="text/javascript" src="js/jquery.tinyscrollbar.min.js"></script>
+
+<script type="text/javascript">
+	$(document).ready(function(){
+		$('#right').tinyscrollbar();	
+	});
+</script>
+
+	
+</head>
+<!--[if gte IE 9]>
+  <style type="text/css">
+    .gradient {
+       filter: none;
+    }
+  </style>
+<![endif]-->
+<body>
+	<!-- BACKGROUND -->
+	<!-- <div id="bgnone"></div> -->
+	<div id="gradient"></div>
+
+	<!-- MENU / FOOTER -->
+	<div id="menu">
+		<ul>
+			<li><a href="index.html">Início</a></li>
+			<li><a href="#">Imagens</a>
+				<div id="submenu" class="big">
+					<ul id="galeria">
+						<li><a href="pinturas.html">PINTURAS</a></li>
+						<li><a href="videos.html">VIDEOS</a></li>
+						<li><a href="fotografia.html">FOTOGRAFIA</a></li>
+						<li><a href="exposicoes.html">EXPOSIÇÕES</a></li>
+						<li><a href="estudio.html">ESTÚDIO</a></li>
+						
+					</ul>
+				</div></li>
+			<li class="atual"><a href="textos-e-publicacoes.html">Textos e publicações</a></li>
+			<li><a href="biografia.html">Biografia</a></li>
+			<li><a href="contato.html">Contato</a></li>
+		</ul>
+		<a onclick="toggleFullScreen()"><div id="fullscreen">fullscreen</div></a>
+	</div>
+	<!-- END MENU / FOOTER -->
+
+	<!-- CONTEÚDO -->
+	<div id="logo" class="inner">Carlito Contini</div>
+	<h1>Textos e Publicações</h1>
+	<div id="left-publicacoes">
+
+		<div class="publicacao">
+			<a href="contini-constroi-universo-angustiante.html">
+				<h2>TADEU CHIARELLI</h2>
+				<p>Contini Constrói Universo Angustiante<br>
+					O Estado de São Paulo – Caderno 2 - 23 de agosto de 1994</p>
+			</a>
+		</div>
+
+		<div class="publicacao">
+			<a href="tadeu-chiarelli-entrevista.html">
+				<h2>TADEU CHIARELLI</h2>
+				<p>Carlito Contini<br>Entrevista - Maio de 1986
+				</p>
+			</a>
+		</div>
+
+		<div class="publicacao">
+			<a href="felipe-chaimovic-texto.html">
+				<h2>FELIPE CHAIMOVICH</h2>
+				<p>Ponto e Fuga</p>
+			</a>
+		</div>
+
+	</div>
+	<div id="right">
+
+
+	</div>
+
+<script type="text/javascript">
+$('#sub-submenu span a').mouseenter(function() {
+	$(this).parent().parent().prev().css('background-color', 'white');
+	$(this).parent().parent().prev().css('color', '#333');
+});
+
+$('#sub-submenu span a').mouseleave(function() {
+	$(this).parent().parent().prev().css('background-color', '');
+	$(this).parent().parent().prev().css('color', '');
+});
+</script>
+
+</body>
+</html>

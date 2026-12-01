@@ -1,0 +1,97 @@
+	<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Carlito Contini</title>
+<link media="screen" type="text/css" rel="stylesheet" href="css/all.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/bg.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/menu.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/timeline.css" />
+
+<script type="text/javascript" src="http://code.jquery.com/jquery-latest.js"></script>
+<script src="js/fullscreen.js"></script>
+<script type="text/javascript" src="js/jquery.tinyscrollbar.min.js"></script>
+
+<script type="text/javascript">
+	$(document).ready(function(){
+		$('#right').tinyscrollbar();	
+	});
+</script>
+
+	
+</head>
+<!--[if gte IE 9]>
+  <style type="text/css">
+    .gradient {
+       filter: none;
+    }
+  </style>
+<![endif]-->
+<body>
+	<!-- BACKGROUND -->
+	<!-- <div id="bgnone"></div> -->
+	<div id="gradient"></div>
+
+	<!-- MENU / FOOTER -->
+	<div id="menu">
+		<ul>
+			<li><a href="index.html">Início</a></li>
+			<li><a href="#">Imagens</a>
+				<div id="submenu" class="big">
+					<ul id="galeria">
+						<li><a href="pinturas.html">PINTURAS</a></li>
+						<li><a href="videos.html">VIDEOS</a></li>
+						<li><a href="fotografia.html">FOTOGRAFIA</a></li>
+						<li><a href="exposicoes.html">EXPOSIÇÕES</a></li>
+						<li><a href="estudio.html">ESTÚDIO</a></li>
+						
+					</ul>
+				</div></li>
+			<li class="atual"><a href="textos-e-publicacoes.html">Textos e publicações</a></li>
+			<li><a href="biografia.html">Biografia</a></li>
+			<li><a href="contato.html">Contato</a></li>
+		</ul>
+		<a onclick="toggleFullScreen()"><div id="fullscreen">fullscreen</div></a>
+	</div>
+	<!-- END MENU / FOOTER -->
+
+	<!-- CONTEÚDO -->
+	<div id="logo" class="inner">Carlito Contini</div>
+	<h1>Textos e Publicações</h1>
+	<div id="left">
+		<h2>TADEU CHIARELLI</h2>
+		<p>Contini Constrói Universo Angustiante</p>
+		<p>O Estado de São Paulo – Caderno 2 <br />23 de agosto de 1994</p>
+		<a href="arquivos/contini-constroi-universo-angustiante.pdf">download pdf</a>
+		<p style="padding-top:15px;"><a href="textos-e-publicacoes.html">voltar</a></p>
+	</div>
+	<div id="right">
+
+		<div class="scrollbar"><div class="track"><div class="thumb"><div class="end"></div></div></div></div>
+		<div class="viewport">
+ 		<div class="overview"> 
+
+		<p>Órfã da pintura moderna após a morte de Iberê Camargo, à arte brasileira resta concentrar-se na pintura que reorganiza e recompõe os vários signos e procedimentos das culturas visuais do passado remoto e recente, filtrados pela subjetividade contemporânea. Se até Camargo o pintor engendrava imagens e atitudes pictóricas no esforço de manifestar seu inconformismo e/ou suas utopias, o pintor atual, quando de interesse, parece encarar sua produção como atestado de sua perplexidade perante o mundo e a arte, não vendo fora dos limites da própria pintura, enquanto linguagem totalmente codificada, outro campo de atuação.</p>
+		<p>É nesse contexto de perplexidade, que gera um refluxo absoluto em busca de uma nova elaboração possível dos códigos visuais das mais variadas tradições, que se insere a produção de Carlito Contini. Faz anos o artista vem formando seu universo poético repetindo e fazendo confluir em seus trabalhos imagens e procedimentos pictóricos recolhidos em momentos diferentes da história da pintura. Em sua fase atual desenvolve a acoplagem de ícones arcaizantes com uma leitura irreverente e irônica da op art, transformando-a irremediavelmente em signo cristalizado.</p>
+		<p>Juntando visualidades tão antagônicas através de uma sensibilidade conectada com os limites impostos à pintura na atualidade, Contini constrói um universo obsessivo e angustiante, metáfora de sua perplexidade perante o mundo e a arte, metáfora da própria pintura de hoje.</p>
+
+
+		</div>
+		</div>
+
+	</div>
+
+<script type="text/javascript">
+$('#sub-submenu span a').mouseenter(function() {
+	$(this).parent().parent().prev().css('background-color', 'white');
+	$(this).parent().parent().prev().css('color', '#333');
+});
+
+$('#sub-submenu span a').mouseleave(function() {
+	$(this).parent().parent().prev().css('background-color', '');
+	$(this).parent().parent().prev().css('color', '');
+});
+</script>
+			
+</body>
+</html>

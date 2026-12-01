@@ -1,0 +1,78 @@
+ <!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Carlito Contini</title>
+<link media="screen" type="text/css" rel="stylesheet" href="css/all.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/bg.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/menu.css" />
+
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script src="js/fullscreen.js"></script>
+
+
+</head>
+<!--[if gte IE 9]>
+  <style type="text/css">
+    .gradient {
+       filter: none;
+    }
+  </style>
+<![endif]-->
+<body>
+	<!-- BACKGROUND -->
+	<div id="bginicio"></div>
+	<div id="gradient"></div>
+
+	<!-- MENU / FOOTER -->
+	<div id="menu">
+		<ul>
+			<li><a href="index.html" class="index">Início</a></li>
+			<li><a href="#" class="index">Imagens</a>
+				<div id="submenu" class="big">
+					<ul id="galeria">
+						<li><a href="pinturas.html">PINTURAS</a></li>
+						<li><a href="videos.html">VIDEOS</a></li>
+						<li><a href="fotografia.html">FOTOGRAFIA</a>
+							<!-- <div id="sub-submenu">
+								<span><a href="fotografia.html#ampliacoes">AMPLIAÇÕES</a></span>
+								<span><a href="fotografia.html#framesselecionados">FRAMES SELECIONADOS</a></span>
+							</div> -->
+						</li>
+						<li><a href="exposicoes.html">EXPOSIÇÕES</a></li>
+						<li><a href="estudio.html">ESTÚDIO</a></li>
+						
+					</ul>
+				</div></li>
+			<li><a href="textos-e-publicacoes.html" class="index">Textos e publicações</a></li>
+			<li><a href="biografia.html" class="index">Biografia</a></li>
+			<li><a href="contato.html" class="index">Contato</a></li>
+		</ul>
+		<a onclick="toggleFullScreen()"><div id="fullscreen">fullscreen</div></a>
+	</div>
+	<!-- END MENU / FOOTER -->
+
+	<!-- CONTEÚDO -->
+	<div id="logo" class="home">Carlito Contini</div>
+	<!-- <div id="linguas">
+		<ul>
+			<li><a href="#">ENGLISH</a></li>
+			<li><a href="#">PORTUGUÊS</a></li>
+		</ul>
+	</div> -->
+</body>
+
+<script type="text/javascript">
+$('#sub-submenu span a').mouseenter(function() {
+	$(this).parent().parent().prev().css('background-color', 'white');
+	$(this).parent().parent().prev().css('color', '#333');
+});
+
+$('#sub-submenu span a').mouseleave(function() {
+	$(this).parent().parent().prev().css('background-color', '');
+	$(this).parent().parent().prev().css('color', '');
+});
+</script>
+
+
+</html>

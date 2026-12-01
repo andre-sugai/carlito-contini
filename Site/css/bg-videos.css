@@ -1,0 +1,50 @@
+#bginicio, div#bgimagens, div#bgtextos, div#bgbiografia, div#bgestudio, div#bgcontato, div#bgnone { 
+    position:fixed;
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    bottom: 0;
+    z-index: -2;
+}
+
+#bginicio{
+    background: linear-gradient(to right, rgba(255,0,0,0), white 99%), url("../img/bg.jpg");
+    background-size: cover;
+}
+
+/* Mobile */
+
+@media only screen and (max-width: 504px) and (min-width: 413px) {
+  
+    div#bginicio {
+        background: linear-gradient(to right, rgba(255,0,0,0), white 60%), url("../img/bg.jpg"); 
+        background-size: cover;
+        
+    }
+
+@media only screen and (max-width: 414px) and (min-width: 359px) {
+  
+    div#bginicio {
+        background: linear-gradient(to right, rgba(255,0,0,0), white 60%), url("../img/bg.jpg"); 
+        background-size: cover;
+        
+    }
+    
+@media only screen and (max-width: 360px) and (min-width: 321px) {
+  
+    div#bginicio {
+        background: linear-gradient(to right, rgba(255,0,0,0), white 60%), url("../img/bg.jpg"); 
+        background-size: cover;
+        
+    }
+
+@media only screen and (max-width: 320px) and (min-width: 200px) {
+  
+    div#bginicio {
+        background: linear-gradient(to right, rgba(255,0,0,0), white 60%), url("../img/bg.jpg"); 
+        background-size: cover;
+        
+    }
+
+}
+

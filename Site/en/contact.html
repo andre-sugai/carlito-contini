@@ -1,0 +1,115 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>carlitocontini.com</title>
+<link media="screen" type="text/css" rel="stylesheet" href="css/all-contato.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/bg-contato.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/menu-contato.css" />
+<link media="screen" type="text/css" rel="stylesheet" href="css/timeline.css" />
+
+<script type="text/javascript" src="http://code.jquery.com/jquery-latest.js"></script>
+<script src="js/fullscreen.js"></script>
+<script type="text/javascript" src="js/jquery.tinyscrollbar.min.js"></script>
+
+<script type="text/javascript">
+	$(document).ready(function(){
+		$('#right').tinyscrollbar();	
+	});
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0", user-scalable="no">
+    
+</head>
+    
+<input type="checkbox" id="bt_menu">
+   <!-- <label for="bt_menu">&#9776;</label> -->
+<div id="menu_border">
+    <label for="bt_menu">
+    <span></span>
+    <span></span>
+    <span></span>
+         </label> 
+</div>
+    <nav class="menumobile">
+    <ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="#">IMAGES</a>
+        <ul>
+        <li><a href="mobile-paintings.html">PAINTINGS</a></li>
+        <li><a href="videos.html">VIDEOS</a></li>
+            <li id="submenu"><a href="expansions.html">EXPANSIONS</a></li>
+            <li id="submenu"><a href="frames-mobile.html">SELECTED FRAMES</a></li>
+        <li><a href="studio-mobile.html">STUDIO</a></li>
+        </ul>
+    </li>
+    <li><a href="texts-and-publications-mobile.html">TEXTS AND PUBLICATIONS</a></li>
+    <li><a href="biography-mobile.html">BIOGRAPHY</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+    </nav>
+    
+<!--[if gte IE 9]>
+  <style type="text/css">
+    .gradient {
+       filter: none;
+    }
+  </style>
+<![endif]-->
+<body>
+	<!-- BACKGROUND -->
+	<!-- <div id="bgnone"></div> -->
+	<div id="gradient"></div>
+
+	<div id="menu">
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li ><a href="contact.html#">Pictures</a>
+				<div id="submenu" class="big">
+					<ul id="galeria">
+						<li><a href="paiting.html">PAINTINGS</a></li>
+						<li><a href="videos.html">VIDEOS</a>
+							<div id="sub-submenu">
+								<span><a href="videos.html">CIRCULAR PATIENT, 2009, 3 RECORDINGS OF VIDEO INSTALLATION</a></span>
+							</div>
+						</li>
+								<li class="menor"><a href="expansions.html">EXPANSIONS</a></li>
+								<li class="menor"><a href="frames.html">SELECTED FRAMES</a></li>
+						<li><a href="studio.html">STUDIO</a></li>
+					</ul>
+				</div></li>
+			<li><a href="texts-and-publications.html">Texts and publications</a></li>
+			<li><a href="biography.html">Biography</a></li>
+			<li class="atual"><a href="contact.html">Contact</a></li>
+		</ul>
+		<a onclick="toggleFullScreen()"><div id="fullscreen">fullscreen</div></a>
+	</div>
+	<!-- END MENU / FOOTER -->
+
+	<!-- CONTEÚDO -->
+	<div id="logo" class="inner">Carlito Contini</div>
+	<h1>Contact</h1>
+	<div id="right">
+
+		<h2>Contact info:</h2>
+		<br  />
+		<p>+55 11 973 786 067</p>
+		<br />
+		<p style="text-transform: lowercase!importante; font-variant: normal!important;">carlito.contini@gmail.com</p>
+		
+	</div>
+
+<script type="text/javascript">
+$('#sub-submenu span a').mouseenter(function() {
+	$(this).parent().parent().prev().css('background-color', 'white');
+	$(this).parent().parent().prev().css('color', '#333');
+});
+
+$('#sub-submenu span a').mouseleave(function() {
+	$(this).parent().parent().prev().css('background-color', '');
+	$(this).parent().parent().prev().css('color', '');
+});
+</script>
+
+</body>
+</html>

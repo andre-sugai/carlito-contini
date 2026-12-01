@@ -1,0 +1,19 @@
+# Arquivos de sistema do Mac
+.DS_Store
+
+# Pastas de arquivos brutos, backups e materiais de gráfica
+Arquivos/
+Erros Corrigidos/
+IMAGEM-TRATAMENTO/
+SALA DO CORO 1 FERNADO LASZLO - finais_ 2023/
+SiteBackup-18-10/
+
+# Arquivos soltos pesados na raiz
+*.pdf
+*.docx
+*.zip
+*.png
+*.tif
+
+# Vídeo muito pesado (>100MB) dentro da pasta beta
+Site/beta/video/paciente_03_linear.mp4
