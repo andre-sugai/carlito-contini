@@ -659,6 +659,8 @@ div#gallery ul li .description .points {
     top: 10px;
 }
     
+}
+
 @media only screen and (max-width: 504px) and (orientation:landscape) {
     
     #imagens {
@@ -718,6 +720,8 @@ div#gallery ul li .description .points {
     top: 10px;
 }
     
+}
+
 @media only screen and (max-width: 480px) and (orientation:landscape)  {
 
     #imagens {
@@ -777,4 +781,69 @@ div#gallery ul li .description .points {
     top: 10px;
 }
     
+}
+
+@media only screen and (max-width: 768px) {
+    #all {
+        position: static !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        overflow: visible !important;
+        top: auto !important;
+    }
+
+    div#gallery {
+        position: static !important;
+        width: 100% !important;
+        left: auto !important;
+        top: auto !important;
+        margin: 0 !important;
+        padding: 75px 20px 60px 20px !important;
+        box-sizing: border-box !important;
+        overflow: visible !important;
+    }
+
+    div#gallery ul,
+    #sessao1 {
+        width: 100% !important;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        float: none !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 16px !important;
+    }
+
+    div#gallery ul li {
+        float: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        max-width: 420px !important;
+    }
+
+    div#gallery ul li #foto {
+        padding: 0 !important;
+        width: 100% !important;
+    }
+
+    div#gallery ul li a {
+        width: 100% !important;
+        height: auto !important;
+        position: relative !important;
+        display: block !important;
+    }
+
+    div#gallery ul li img {
+        width: 100% !important;
+        height: auto !important;
+        display: block !important;
+    }
+
+    div#gallery ul li .description {
+        display: none !important;
+    }
 }
