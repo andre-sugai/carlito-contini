@@ -45,7 +45,7 @@ div#gallery .separador {
 }
 
 #imagens {
-    width: 6900px;
+    width: 7560px;
 }
 
 #all{
@@ -126,6 +126,10 @@ div#gallery ul li .description .points {
     /* position: relative; */
 } 
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -146,7 +150,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
@@ -180,6 +184,10 @@ div#gallery ul li .description .points {
     /* position: relative; */
 } 
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -200,7 +208,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
@@ -238,6 +246,10 @@ div#gallery ul li .description .points {
     /* position: relative; */
 } 
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -258,7 +270,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px;
+    height: 14700px;
     min-height: 550px;
     /* overflow-y: hidden; */
     position: absolute;
@@ -292,6 +304,10 @@ div#gallery ul li .description .points {
     /* position: relative; */
 } 
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -312,7 +328,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 12920px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
@@ -347,6 +363,10 @@ div#gallery ul li .description .points {
     position: relative;
 }
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -367,7 +387,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
@@ -400,6 +420,10 @@ div#gallery ul li .description .points {
     position: relative;
 }
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -420,7 +444,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
@@ -453,6 +477,10 @@ div#gallery ul li .description .points {
     position: relative;
 }
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -473,7 +501,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
@@ -506,6 +534,10 @@ div#gallery ul li .description .points {
     position: relative;
 }
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -526,7 +558,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
@@ -557,6 +589,10 @@ div#gallery ul li .description .points {
     position: relative;
 }
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -577,7 +613,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
@@ -608,6 +644,10 @@ div#gallery ul li .description .points {
     position: relative;
 }
 
+    #sessao0 {
+    height: 1160px !important;
+    }
+
     #sessao1 {
     height: 1890px !important; 
     }
@@ -628,7 +668,7 @@ div#gallery ul li .description .points {
 }
     
 #all {
-    height: 13400px; 
+    height: 14700px; 
     min-height: 550px; 
     overflow-y: hidden; 
     position: absolute; 
